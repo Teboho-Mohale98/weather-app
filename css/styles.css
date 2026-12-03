@@ -6,6 +6,12 @@
   padding: 0;
 }
 
+/* Elements toggled with the hidden attribute must stay hidden even when a
+   class gives them display:flex/grid (loading spinner, error card, etc.). */
+[hidden] {
+  display: none !important;
+}
+
 :root {
   --card-bg: rgba(255, 255, 255, 0.22);
   --card-border: rgba(255, 255, 255, 0.35);
